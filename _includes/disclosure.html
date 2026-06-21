@@ -1,0 +1,13 @@
+{%- comment -%} 대가성 문구 — site.lang 에 따라 자동 선택 (제휴 필수 고지) {%- endcomment -%}
+{%- case site.lang -%}
+{%- when 'es' -%}
+<p class="disclosure">Aviso: Como afiliado de AliExpress, puedo ganar una comisión por las compras cualificadas realizadas a través de los enlaces de esta página, sin coste adicional para ti.</p>
+{%- when 'pt' -%}
+<p class="disclosure">Aviso: Como afiliado da AliExpress, posso ganhar uma comissão pelas compras qualificadas feitas através dos links desta página, sem custo adicional para você.</p>
+{%- when 'fr' -%}
+<p class="disclosure">Avertissement : En tant qu'affilié AliExpress, je peux percevoir une commission sur les achats éligibles effectués via les liens de cette page, sans coût supplémentaire pour vous.</p>
+{%- when 'ko' -%}
+<p class="disclosure">이 페이지는 AliExpress 제휴 활동의 일환으로, 링크를 통한 구매 시 일정액의 수수료를 제공받을 수 있습니다. 구매자에게 추가 비용은 없습니다.</p>
+{%- else -%}
+<p class="disclosure">Disclosure: As an AliExpress affiliate, I may earn a commission from qualifying purchases made through links on this page, at no extra cost to you.</p>
+{%- endcase -%}

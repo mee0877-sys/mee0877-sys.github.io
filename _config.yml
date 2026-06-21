@@ -1,0 +1,25 @@
+# ── GitHub Pages / Jekyll 설정 ──────────────────────────────
+# 배포 후 아래 4개만 본인 값으로 바꾸세요 (README 참고).
+title: "Hallazgos AliExpress"
+description: "Reseñas honestas y las mejores ofertas de AliExpress"
+author: "YOUR NAME"
+url: "https://YOUR-USERNAME.github.io"   # 본인 깃허브 페이지 주소
+baseurl: ""                               # 프로젝트 레포면 "/레포이름"
+
+# 콘텐츠 언어 (es=스페인어 / pt=포르투갈어 / ko=한국어 / en=영어)
+# 이 값만 바꾸면 대가성 문구·언어 태그가 자동으로 바뀜.
+lang: es
+
+markdown: kramdown
+permalink: /:title/
+timezone: Asia/Seoul
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
